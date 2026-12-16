@@ -1,0 +1,2 @@
+judge_model,accuracy,precision,recall,f1,cohen_kappa,matched_candidates,total_candidates,true_positive,true_negative,false_positive,false_negative
+Qwen/Qwen2.5-Coder-3B-Instruct,0.425,0.2717391304347826,0.9259259259259259,0.42016806722689076,0.11082474226804123,240,240,50,52,134,4

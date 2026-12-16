@@ -1,0 +1,5 @@
+torch
+transformers
+huggingface-hub
+safetensors
+pyarrow

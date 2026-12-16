@@ -1,0 +1,2 @@
+candidates_per_problem,problems,first_candidate_passes,judge_selected_passes,first_candidate_pass_at_1,expected_random_pass_at_1,judge_selected_pass_at_1
+10,80,18,24,0.225,0.2025,0.3

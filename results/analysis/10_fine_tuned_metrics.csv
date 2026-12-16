@@ -1,0 +1,2 @@
+judge_model,accuracy,precision,recall,f1,cohen_kappa,matched_candidates,total_candidates,true_positive,true_negative,false_positive,false_negative
+therealanonymous/Qwen2.5-Coder-3B-Instruct-ft-as-a-judge-for-code-correctness,0.835,0.5581395348837209,0.8888888888888888,0.6857142857142857,0.581629742321955,800,800,144,524,114,18

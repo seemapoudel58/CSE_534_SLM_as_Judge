@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local secrets/config
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Generated runtime outputs
+/runs/
+/results/candidates/
+/results/judgments/
+/results/benchmark_labels/
+/results/benchmarks/
+
+
+/benchmarks/CoderEval.tar
+
+/benchmarks/CoderEval/
+/benchmarks/MultiPL-E/
